@@ -50,4 +50,6 @@ The threads library in Arduino allows us to work as if we had multiple CPUs, ena
 
 Timer1 is used for time-related functions, such as measuring time, generating interruptions at specific intervals, and controlling Pulse Width Modulation (PWM) to adjust output speed.
 
-This blog is part of a GitHub wiki. Without changing the links to the photos, everything has been translated into English, and titles have been added to each section.
+**Now, we will proceed with videos demonstrating the proper operation of the machine**
+
+
