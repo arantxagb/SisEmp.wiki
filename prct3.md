@@ -38,10 +38,6 @@ An Arduino joystick operates through potentiometers generating analog signals pr
 
 Additionally, we have a button for hardware interrupts and two LEDs to explain the machine's state.
 
-**Software Components:**
-
-At the software level, we've implemented threads, Timer1, and configured the watchdog.
-
 **Watchdog Timer:**
 
 The watchdog is a safety timer that automatically restarts the microcontroller if it doesn't receive a signal within a specific interval. It prevents program crashes, ensuring continuous operation and improving system robustness.
