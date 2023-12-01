@@ -32,6 +32,16 @@ Para movernos por las distintas opciones usamos el joystick:
 
 Un joystick para Arduino opera mediante potenciómetros que generan señales analógicas proporcionales a la posición de los ejes X e Y, y un botón que produce una señal digital. Cuando el joystick se mueve, los potenciómetros cambian su resistencia, y Arduino lee estas variaciones para determinar la posición en cada eje. El botón se lee como un estado alto o bajo. Estos valores se utilizan en el código para controlar dispositivos o tomar decisiones en función de la entrada del joystick.
 
-Finalmente contamos con un boton y dos leds. El botón nos sirve para las interrupciones y los leds nos ayudan a explicar el estado de la máquina.
+Finalmente contamos con un boton y dos leds. El botón nos sirve para las interrupciones hardware y los leds nos ayudan a explicar el estado de la máquina.
+
+Además, a nivel software hemos implementado threads, timer1 y hemos configurado el watchdog.
+
+El watchdog es un temporizador de seguridad que reinicia automáticamente el microcontrolador si no recibe una señal dentro de un intervalo específico. Sirve para prevenir bloqueos o fallas en el programa, asegurando la continuidad de la operación y mejorando la robustez del sistema.
+
+La librería threads en Arduino nos sirve para trabajar como si tuvieramos varias cpus, pudiendo así hacer varias tareas a la vez, pero en un sistema monocore.
+
+Timer1 en Arduino se utiliza para funciones temporales, como medir el tiempo, generar interrupciones en intervalos específicos y controlar la modulación de ancho de pulso (PWM) para ajustar la velocidad de salida. 
+
+
 
 
