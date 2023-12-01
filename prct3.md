@@ -1,3 +1,5 @@
+#The vending machine
+
 **Welcome to the Third Practice of Embedded Systems and Real-Time. In this practice, we will tackle the challenge of programming a vending machine.**
 
 Obviously, we don't have a full-sized vending machine, but we'll emulate its behavior with the help of an Arduino board and a couple of additional elements that we'll explain below.
