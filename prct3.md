@@ -1,47 +1,55 @@
-Bienvenidos a la tercera practica de sistemas empotrados y de tiempo real. En esta práctica nos estaremos enfrentando al problema de programar una máquina expendedora.
+**Welcome to the Third Practice of Embedded Systems and Real-Time. In this practice, we will tackle the challenge of programming a vending machine.**
 
-Obviamente no contamos con una de tamaño real, pero vamos a emular su comportamiento con la ayuda de una placa arduino y un par de elementos mas que explicaremos a continuacion. 
+Obviously, we don't have a full-sized vending machine, but we'll emulate its behavior with the help of an Arduino board and a couple of additional elements that we'll explain below.
 
-Primero, obviamente, la placa:
+**Arduino Board:**
 
-![image](https://github.com/arantxagb/SisEmp/assets/92941311/5bb491ce-1a8c-48c8-9883-ed3b864df891)
+![Arduino Board](https://github.com/arantxagb/SisEmp/assets/92941311/5bb491ce-1a8c-48c8-9883-ed3b864df891)
 
-Las placas Arduino, como la versión R3, están basadas en microcontroladores AVR de 8 bits de la familia Atmel, como el ATmega8, ATmega168, ATmega328, ATmega1280 y ATmega2560. La placa R3 incluye componentes adicionales para facilitar la programación y el uso, como conexión USB, regulador de voltaje y pines analógicos/digitales, convirtiéndola en una opción versátil y asequible para proyectos de electrónica.
+Arduino boards, like the R3 version, are based on 8-bit AVR microcontrollers from the Atmel family, such as ATmega8, ATmega168, ATmega328, ATmega1280, and ATmega2560. The R3 board includes additional components for easy programming and use, like USB connectivity, voltage regulator, and analog/digital pins, making it a versatile and affordable choice for electronics projects.
 
-Ahora hablaremos de los sensores que tenemos, entre ellos, el ultrasonidos:
+**Ultrasonic Sensor:**
 
-![image](https://github.com/arantxagb/SisEmp/assets/92941311/7ba22729-ea51-4e90-b489-59f2b6ebe57c)
+![Ultrasonic Sensor](https://github.com/arantxagb/SisEmp/assets/92941311/7ba22729-ea51-4e90-b489-59f2b6ebe57c)
 
-El sensor mide distancias a objetos utilizando una técnica similar a la del SONAR. Emite pulsos de sonido a frecuencias específicas, aproximadamente alrededor de 40 kHz, y calcula el tiempo que tarda en recibir el eco de estos pulsos, que se produce al rebotar en un objeto. Este tiempo de vuelo del sonido reflejado permite determinar la distancia entre el dispositivo y el objeto en cuestión.
+The ultrasonic sensor measures distances to objects using a technique similar to SONAR. It emits sound pulses at specific frequencies, around 40 kHz, and calculates the time it takes to receive the echo of these pulses bouncing off an object. This time of flight of the reflected sound allows determining the distance between the device and the object in question.
 
-También contamos con un sensor temperatura/Humedad DHT11:
+**Temperature/Humidity Sensor (DHT11):**
 
-![image](https://github.com/arantxagb/SisEmp/assets/92941311/aec36799-79ef-41ae-99d9-1d9f1474281a)
+![Temperature/Humidity Sensor](https://github.com/arantxagb/SisEmp/assets/92941311/aec36799-79ef-41ae-99d9-1d9f1474281a)
 
-Es un sensor que detecta y mide la temperatura y la humedad en el ambiente. Utiliza un termistor para medir la temperatura y un higrómetro para medir la humedad. El sensor convierte estas mediciones en señales digitales que pueden ser fácilmente leídas y utilizadas por microcontroladores como Arduino para monitorear las condiciones ambientales.
+This sensor detects and measures temperature and humidity in the environment. It uses a thermistor to measure temperature and a hygrometer to measure humidity. The sensor converts these measurements into digital signals that can be easily read and used by microcontrollers like Arduino to monitor environmental conditions.
 
-Contamos además con un LCD:
+**LCD Display:**
 
-![image](https://github.com/arantxagb/SisEmp/assets/92941311/62dbf82d-3097-489b-bcde-173fda43ecd3)
+![LCD Display](https://github.com/arantxagb/SisEmp/assets/92941311/62dbf82d-3097-489b-bcde-173fda43ecd3)
 
-Un LCD (Liquid Crystal Display o pantalla de cristal líquido) funciona al modular la luz a través de cristales líquidos que responden a cambios eléctricos. Estos cristales líquidos se alinean para permitir o bloquear el paso de la luz, creando así segmentos visibles que forman caracteres y gráficos en la pantalla. La información se muestra cuando una corriente eléctrica activa los píxeles correspondientes, y la retroiluminación, si está presente, ilumina la pantalla para mejorar la visibilidad.
+A Liquid Crystal Display (LCD) modulates light through liquid crystals that respond to electrical changes. These liquid crystals align to allow or block the passage of light, creating visible segments forming characters and graphics on the screen. Information is displayed when an electric current activates the corresponding pixels, and the backlight, if present, illuminates the screen to improve visibility.
 
-Para movernos por las distintas opciones usamos el joystick:
+**Joystick:**
 
-![image](https://github.com/arantxagb/SisEmp/assets/92941311/ff57eff0-c200-4515-9673-ed582c7768d2)
+![Joystick](https://github.com/arantxagb/SisEmp/assets/92941311/ff57eff0-c200-4515-9673-ed582c7768d2)
 
-Un joystick para Arduino opera mediante potenciómetros que generan señales analógicas proporcionales a la posición de los ejes X e Y, y un botón que produce una señal digital. Cuando el joystick se mueve, los potenciómetros cambian su resistencia, y Arduino lee estas variaciones para determinar la posición en cada eje. El botón se lee como un estado alto o bajo. Estos valores se utilizan en el código para controlar dispositivos o tomar decisiones en función de la entrada del joystick.
+An Arduino joystick operates through potentiometers generating analog signals proportional to the position of the X and Y axes and a button producing a digital signal. When the joystick moves, the potentiometers change their resistance, and Arduino reads these variations to determine the position on each axis. The button is read as a high or low state. These values are used in the code to control devices or make decisions based on joystick input.
 
-Finalmente contamos con un boton y dos leds. El botón nos sirve para las interrupciones hardware y los leds nos ayudan a explicar el estado de la máquina.
+**Button and LEDs:**
 
-Además, a nivel software hemos implementado threads, timer1 y hemos configurado el watchdog.
+Additionally, we have a button for hardware interrupts and two LEDs to explain the machine's state.
 
-El watchdog es un temporizador de seguridad que reinicia automáticamente el microcontrolador si no recibe una señal dentro de un intervalo específico. Sirve para prevenir bloqueos o fallas en el programa, asegurando la continuidad de la operación y mejorando la robustez del sistema.
+**Software Components:**
 
-La librería threads en Arduino nos sirve para trabajar como si tuvieramos varias cpus, pudiendo así hacer varias tareas a la vez, pero en un sistema monocore.
+At the software level, we've implemented threads, Timer1, and configured the watchdog.
 
-Timer1 en Arduino se utiliza para funciones temporales, como medir el tiempo, generar interrupciones en intervalos específicos y controlar la modulación de ancho de pulso (PWM) para ajustar la velocidad de salida. 
+**Watchdog Timer:**
 
+The watchdog is a safety timer that automatically restarts the microcontroller if it doesn't receive a signal within a specific interval. It prevents program crashes, ensuring continuous operation and improving system robustness.
 
+**Threads Library:**
 
+The threads library in Arduino allows us to work as if we had multiple CPUs, enabling us to perform several tasks simultaneously in a single-core system.
 
+**Timer1 in Arduino:**
+
+Timer1 is used for time-related functions, such as measuring time, generating interruptions at specific intervals, and controlling Pulse Width Modulation (PWM) to adjust output speed.
+
+This blog is part of a GitHub wiki. Without changing the links to the photos, everything has been translated into English, and titles have been added to each section.
