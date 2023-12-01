@@ -1,4 +1,4 @@
-#The vending machine
+**The vending machine**
 
 **Welcome to the Third Practice of Embedded Systems and Real-Time. In this practice, we will tackle the challenge of programming a vending machine.**
 
