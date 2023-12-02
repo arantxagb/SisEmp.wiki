@@ -30,6 +30,8 @@ An Arduino joystick operates through potentiometers generating analog signals pr
 
 Additionally, we have a button for hardware interrupts and two LEDs to explain the machine's state.
 
+## Software
+
 **Watchdog Timer:**
 
 The watchdog is a safety timer that automatically restarts the microcontroller if it doesn't receive a signal within a specific interval. It prevents program crashes, ensuring continuous operation and improving system robustness.
@@ -41,6 +43,8 @@ The threads library in Arduino allows us to work as if we had multiple CPUs, ena
 **Timer1 in Arduino:**
 
 Timer1 is used for time-related functions, such as measuring time, generating interruptions at specific intervals, and controlling Pulse Width Modulation (PWM) to adjust output speed.
+
+## Demostration
 
 **Now, we will proceed with videos demonstrating the proper operation of the machine**
 
