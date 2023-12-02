@@ -58,7 +58,6 @@ https://github.com/arantxagb/SisEmp/assets/92941311/c0b784ed-dac5-4a9e-908e-e16c
 
 En este video comprobamos que si pulsamos el botón entre 2-3 segundos en medio de la ejecucion de cualquiera de los pasos anteriores, se resetea el programa y vuelve al punto de comprobar si hay cliente.
 
-Uploading WhatsApp Video 2023-12-02 at 15.05.45.mp4…
+https://github.com/arantxagb/SisEmp/assets/92941311/95a3e547-f715-4ebf-b45a-0c53446b6870
 
-
-
+Ahora, vemos como pulsando el boton durante mas de 5 segundos nuestro programa entra en modo de administrador
