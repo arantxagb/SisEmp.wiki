@@ -52,12 +52,27 @@ Timer1 is used for time-related functions, such as measuring time, generating in
 
 **Now, we will proceed with videos demonstrating the proper operation of the machine**
 
-En este primer video podemos apreciar como se enciende la placa, siendo lo primero que hace poner el mensaje de "cargando..." a la vez que parpadea un led 3 veces y después el mensaje cambia a "de servicio". Una vez que eso sucede, el programa comprueba que haya alguien en frente (no se ve el mensaje de "ESPERANDO CLIENTE" porque estoy yo) y después muestra la temperatura y humedad durante 5 segundos. Una vez ha pasado todo esto, podemos navegar por la lista de bebidas como se ve en este video y elegir la bebida que queremos. Al final, despues del mensaje "RETIRE BEBIDA" nuestro programa vuelve a comprobar si hay cliente y empezar de nuevo con el proceso.
+In this first video, we can observe the initialization of the board. The initial action is to display the message "loading..." while blinking an LED three times. Subsequently, the message changes to "out of service." Once this occurs, the program checks for the presence of someone in front (the "WAITING FOR CUSTOMER" message is not visible because I am present), followed by displaying the temperature and humidity for 5 seconds. After this sequence, navigation through the drink list is possible, as shown in the video. The user can choose a beverage. Finally, after the "REMOVE DRINK" message, the program checks for a customer and restarts the process.
 
-https://github.com/arantxagb/SisEmp/assets/92941311/c0b784ed-dac5-4a9e-908e-e16cadd34c33
+(https://github.com/arantxagb/SisEmp/assets/92941311/c0b784ed-dac5-4a9e-908e-e16cadd34c33)
 
-En este video comprobamos que si pulsamos el botón entre 2-3 segundos en medio de la ejecucion de cualquiera de los pasos anteriores, se resetea el programa y vuelve al punto de comprobar si hay cliente.
+In this video, we demonstrate that pressing the button for 2-3 seconds during any of the aforementioned steps resets the program, returning to the customer check point.
+(https://github.com/arantxagb/SisEmp/assets/92941311/95a3e547-f715-4ebf-b45a-0c53446b6870)
 
-https://github.com/arantxagb/SisEmp/assets/92941311/95a3e547-f715-4ebf-b45a-0c53446b6870
+Now, by pressing the button for more than 5 seconds, our program enters administrator mode (both LEDs light up). In this mode, there is another list of things to review, such as various sensors, the elapsed time the board has been on, etc. Moving the joystick to the left returns to the main menu. One administrative action is changing the prices of items; to save the new price, press the joystick, and to cancel and go back, simply move the joystick to the left.
 
-Ahora, vemos como pulsando el boton durante mas de 5 segundos nuestro programa entra en modo de administrador
+(https://github.com/arantxagb/SisEmp/assets/92941311/c8c41f9d-ed96-4222-8dae-734c20d7834c)
+
+In this video, if we press the button for more than 5 seconds in administrator mode, it returns to the customer section.
+
+(https://github.com/arantxagb/SisEmp/assets/92941311/fb30a6e9-d73d-4523-a201-bf8e75ec349a)
+
+Here, we can see how the ultrasonic sensor works to wait for the customer.
+
+(https://github.com/arantxagb/SisEmp/assets/92941311/014adaf9-c8dd-4203-a095-0a75fea6db14)
+
+Finally, in this video, we observe how the price change works from administrator mode to customer mode.
+
+(https://github.com/arantxagb/SisEmp/assets/92941311/c2ae2625-a863-4440-b2b1-091bca04e355)
+
+
