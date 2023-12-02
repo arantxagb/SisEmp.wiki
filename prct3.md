@@ -52,4 +52,13 @@ Timer1 is used for time-related functions, such as measuring time, generating in
 
 **Now, we will proceed with videos demonstrating the proper operation of the machine**
 
+En este primer video podemos apreciar como se enciende la placa, siendo lo primero que hace poner el mensaje de "cargando..." a la vez que parpadea un led 3 veces y después el mensaje cambia a "de servicio". Una vez que eso sucede, el programa comprueba que haya alguien en frente (no se ve el mensaje de "ESPERANDO CLIENTE" porque estoy yo) y después muestra la temperatura y humedad durante 5 segundos. Una vez ha pasado todo esto, podemos navegar por la lista de bebidas como se ve en este video y elegir la bebida que queremos. Al final, despues del mensaje "RETIRE BEBIDA" nuestro programa vuelve a comprobar si hay cliente y empezar de nuevo con el proceso.
+
+https://github.com/arantxagb/SisEmp/assets/92941311/c0b784ed-dac5-4a9e-908e-e16cadd34c33
+
+En este video comprobamos que si pulsamos el botón entre 2-3 segundos en medio de la ejecucion de cualquiera de los pasos anteriores, se resetea el programa y vuelve al punto de comprobar si hay cliente.
+
+Uploading WhatsApp Video 2023-12-02 at 15.05.45.mp4…
+
+
 
