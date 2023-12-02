@@ -34,15 +34,15 @@ Additionally, we have a button for hardware interrupts and two LEDs to explain t
 
 **Watchdog Timer:**
 
-The watchdog is a safety timer that automatically restarts the microcontroller if it doesn't receive a signal within a specific interval. It prevents program crashes, ensuring continuous operation and improving system robustness.
+The watchdog is a safety timer that automatically restarts the microcontroller if it doesn't receive a signal within a specific interval. It prevents program crashes, ensuring continuous operation and improving system robustness. 
 
 **Threads Library:**
 
-The threads library in Arduino allows us to work as if we had multiple CPUs, enabling us to perform several tasks simultaneously in a single-core system.
+The threads library in Arduino allows us to work as if we had multiple CPUs, enabling us to perform several tasks simultaneously in a single-core system. With this, I could read the joystick at the same time that I showed the temperature and humidity in the LCD, for example.
 
 **Timer1 in Arduino:**
 
-Timer1 is used for time-related functions, such as measuring time, generating interruptions at specific intervals, and controlling Pulse Width Modulation (PWM) to adjust output speed.
+Timer1 is used for time-related functions, such as measuring time, generating interruptions at specific intervals, and controlling Pulse Width Modulation (PWM) to adjust output speed. I used it to increment the counter by 1 every second.
 
 ## Demostration
 
