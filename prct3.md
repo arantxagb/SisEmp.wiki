@@ -52,7 +52,7 @@ Timer1 is used for time-related functions, such as measuring time, generating in
 
 **Now, we will proceed with videos demonstrating the proper operation of the machine**
 
-In this first video, we can observe the initialization of the board. The initial action is to display the message "loading..." while blinking an LED three times. Subsequently, the message changes to "out of service." Once this occurs, the program checks for the presence of someone in front (the "WAITING FOR CUSTOMER" message is not visible because I am present), followed by displaying the temperature and humidity for 5 seconds. After this sequence, navigation through the drink list is possible, as shown in the video. The user can choose a beverage. Finally, after the "REMOVE DRINK" message, the program checks for a customer and restarts the process.
+In this first video, we can observe the initialization of the board. The initial action is to display the message "Cargando..." while blinking an LED three times. Subsequently, the message changes to "De servicio" Once this occurs, the program checks for the presence of someone in front (the "ESPERANDO CLIENTE" message is not visible because I am present), followed by displaying the temperature and humidity for 5 seconds. After this sequence, navigation through the drink list is possible, as shown in the video. The user can choose a beverage. Finally, after the "RETIRE BEBIDA" message, the program checks for a customer and restarts the process.
 
 [Link to the first video](https://github.com/arantxagb/SisEmp/assets/92941311/c0b784ed-dac5-4a9e-908e-e16cadd34c33)
 
