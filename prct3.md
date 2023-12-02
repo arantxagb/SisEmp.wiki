@@ -51,28 +51,26 @@ The threads library in Arduino allows us to work as if we had multiple CPUs, ena
 Timer1 is used for time-related functions, such as measuring time, generating interruptions at specific intervals, and controlling Pulse Width Modulation (PWM) to adjust output speed.
 
 **Now, we will proceed with videos demonstrating the proper operation of the machine**
-
 In this first video, we can observe the initialization of the board. The initial action is to display the message "loading..." while blinking an LED three times. Subsequently, the message changes to "out of service." Once this occurs, the program checks for the presence of someone in front (the "WAITING FOR CUSTOMER" message is not visible because I am present), followed by displaying the temperature and humidity for 5 seconds. After this sequence, navigation through the drink list is possible, as shown in the video. The user can choose a beverage. Finally, after the "REMOVE DRINK" message, the program checks for a customer and restarts the process.
 
-(https://github.com/arantxagb/SisEmp/assets/92941311/c0b784ed-dac5-4a9e-908e-e16cadd34c33)
+[Link to the first video](https://github.com/arantxagb/SisEmp/assets/92941311/c0b784ed-dac5-4a9e-908e-e16cadd34c33)
 
 In this video, we demonstrate that pressing the button for 2-3 seconds during any of the aforementioned steps resets the program, returning to the customer check point.
-(https://github.com/arantxagb/SisEmp/assets/92941311/95a3e547-f715-4ebf-b45a-0c53446b6870)
+
+[Link to the second video](https://github.com/arantxagb/SisEmp/assets/92941311/95a3e547-f715-4ebf-b45a-0c53446b6870)
 
 Now, by pressing the button for more than 5 seconds, our program enters administrator mode (both LEDs light up). In this mode, there is another list of things to review, such as various sensors, the elapsed time the board has been on, etc. Moving the joystick to the left returns to the main menu. One administrative action is changing the prices of items; to save the new price, press the joystick, and to cancel and go back, simply move the joystick to the left.
 
-(https://github.com/arantxagb/SisEmp/assets/92941311/c8c41f9d-ed96-4222-8dae-734c20d7834c)
+[Link to the third video](https://github.com/arantxagb/SisEmp/assets/92941311/c8c41f9d-ed96-4222-8dae-734c20d7834c)
 
 In this video, if we press the button for more than 5 seconds in administrator mode, it returns to the customer section.
 
-(https://github.com/arantxagb/SisEmp/assets/92941311/fb30a6e9-d73d-4523-a201-bf8e75ec349a)
+[Link to the fourth video](https://github.com/arantxagb/SisEmp/assets/92941311/fb30a6e9-d73d-4523-a201-bf8e75ec349a)
 
 Here, we can see how the ultrasonic sensor works to wait for the customer.
 
-(https://github.com/arantxagb/SisEmp/assets/92941311/014adaf9-c8dd-4203-a095-0a75fea6db14)
+[Link to the fifth video](https://github.com/arantxagb/SisEmp/assets/92941311/014adaf9-c8dd-4203-a095-0a75fea6db14)
 
 Finally, in this video, we observe how the price change works from administrator mode to customer mode.
 
-(https://github.com/arantxagb/SisEmp/assets/92941311/c2ae2625-a863-4440-b2b1-091bca04e355)
-
-
+[Link to the sixth video](https://github.com/arantxagb/SisEmp/assets/92941311/c2ae2625-a863-4440-b2b1-091bca04e355)
